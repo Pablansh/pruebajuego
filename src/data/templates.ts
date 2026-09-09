@@ -1,0 +1,70 @@
+import type { Template } from '../types'
+import { thumbUri } from '../lib/placeholder'
+
+export const templates: Template[] = [
+  {
+    id: 'axiom',
+    title: 'Axiom',
+    subtitle: 'SaaS landing built for dark-mode dashboards',
+    category: 'SaaS',
+    span: 'large',
+    featured: true,
+    accentImage: thumbUri('axiom', 'AXIOM / 01', true),
+  },
+  {
+    id: 'ferrum',
+    title: 'Ferrum',
+    subtitle: 'Industrial e-commerce with heavy typography',
+    category: 'E-commerce',
+    span: 'medium',
+    accentImage: thumbUri('ferrum', 'FERRUM / 02'),
+  },
+  {
+    id: 'noctua',
+    title: 'Noctua',
+    subtitle: 'Studio portfolio with cinematic scroll',
+    category: 'Portfolio',
+    span: 'small',
+    accentImage: thumbUri('noctua', 'NOCTUA / 03'),
+  },
+  {
+    id: 'verso',
+    title: 'Verso',
+    subtitle: 'Editorial magazine grid, serif-forward',
+    category: 'Editorial',
+    span: 'medium',
+    accentImage: thumbUri('verso', 'VERSO / 04'),
+  },
+  {
+    id: 'kinet',
+    title: 'Kinet',
+    subtitle: 'Product launch page with 3D hero',
+    category: 'Product',
+    span: 'small',
+    accentImage: thumbUri('kinet', 'KINET / 05'),
+  },
+  {
+    id: 'atrium',
+    title: 'Atrium',
+    subtitle: 'Real estate showcase, map-first layout',
+    category: 'Real Estate',
+    span: 'medium',
+    accentImage: thumbUri('atrium', 'ATRIUM / 06'),
+  },
+  {
+    id: 'pyre',
+    title: 'Pyre',
+    subtitle: 'Event & conference one-pager',
+    category: 'Events',
+    span: 'small',
+    accentImage: thumbUri('pyre', 'PYRE / 07'),
+  },
+  {
+    id: 'lumen',
+    title: 'Lumen',
+    subtitle: 'Personal brand site with case studies',
+    category: 'Personal Brand',
+    span: 'medium',
+    accentImage: thumbUri('lumen', 'LUMEN / 08'),
+  },
+]

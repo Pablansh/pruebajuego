@@ -1,0 +1,56 @@
+import type { PricingTier } from '../types'
+
+export const pricingTiers: PricingTier[] = [
+  {
+    id: 'express',
+    eyebrow: 'For a single project',
+    name: 'Express',
+    price: '€297',
+    priceNote: 'one template',
+    description: 'One template, full source, ready to prompt.',
+    cta: 'Get Express',
+    features: [
+      { label: '1 template of your choice', included: true },
+      { label: 'Webflow + code export', included: true },
+      { label: 'Cursor / v0 / Lovable prompt pack', included: true },
+      { label: 'Component library access', included: false },
+      { label: 'Priority support', included: false },
+      { label: 'Custom section requests', included: false },
+    ],
+  },
+  {
+    id: 'standard',
+    eyebrow: 'Most freelancers pick this',
+    name: 'Standard',
+    price: '€597',
+    priceNote: 'full library',
+    description: 'All 8 templates, the full component library, and priority support.',
+    cta: 'Get Standard',
+    highlighted: true,
+    features: [
+      { label: 'All 8 templates', included: true },
+      { label: 'Webflow + code export', included: true },
+      { label: 'Cursor / v0 / Lovable prompt pack', included: true },
+      { label: 'Full component library access', included: true },
+      { label: 'Priority support', included: true },
+      { label: 'Custom section requests', included: false },
+    ],
+  },
+  {
+    id: 'custom',
+    eyebrow: 'For agencies & studios',
+    name: 'Custom',
+    price: '€1,499',
+    priceNote: 'built for you',
+    description: 'Everything in Standard plus a bespoke section built to your brief.',
+    cta: 'Talk to us',
+    features: [
+      { label: 'All 8 templates', included: true },
+      { label: 'Webflow + code export', included: true },
+      { label: 'Cursor / v0 / Lovable prompt pack', included: true },
+      { label: 'Full component library access', included: true },
+      { label: 'Priority support', included: true },
+      { label: 'Custom section requests', included: true },
+    ],
+  },
+]
